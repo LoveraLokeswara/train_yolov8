@@ -1,0 +1,11 @@
+# Install PyTorch separately first using the official PyTorch instructions
+# for your Python/CUDA combination, then install these packages.
+
+ultralytics
+PyYAML
+tensorboard
+
+# Optional experiment trackers (install the ones you actually plan to use)
+wandb
+mlflow
+clearml

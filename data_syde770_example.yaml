@@ -1,0 +1,11 @@
+# Example dataset YAML for SYDE 770 PA3
+# Update the "path" field to your dataset root.
+
+path: /absolute/path/to/your_dataset
+train: images/train
+val: images/val
+test: images/test  # optional; remove this line if you do not have a test split
+
+names:
+  0: timmies
+  1: cup
